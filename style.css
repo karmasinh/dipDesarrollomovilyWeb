@@ -1,0 +1,226 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: background-color 0.25s ease, color 0.2s ease, border-color 0.2s;
+}
+
+body {
+    font-family: system-ui, 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+    background: #f1f5f9;
+    color: #0f172a;
+    line-height: 1.5;
+    padding: 2rem 1.5rem;
+}
+
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+
+.card {
+    background: #ffffff;
+    border-radius: 1.5rem;
+    padding: 1.8rem 2rem;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05), 0 2px 6px rgba(0, 0, 0, 0.02);
+    border: 1px solid #e2e8f0;
+    transition: box-shadow 0.2s, background 0.2s;
+}
+
+.card:hover {
+    box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.badge {
+    background: #e2e8f0;
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 0.2rem 0.7rem;
+    border-radius: 40px;
+    color: #1e293b;
+}
+
+.desc {
+    color: #475569;
+    border-left: 3px solid #94a3b8;
+    padding-left: 0.9rem;
+    margin: 0.75rem 0 1.4rem 0;
+    font-size: 0.9rem;
+}
+
+
+.demo-area {
+    margin-top: 0.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem;
+}
+
+button {
+    background: #1e293b;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border-radius: 2rem;
+    cursor: pointer;
+    transition: transform 0.1s, background 0.2s;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+button:hover {
+    background: #0f172a;
+    transform: scale(0.98);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+input {
+    padding: 0.6rem 1rem;
+    border-radius: 2rem;
+    border: 1px solid #cbd5e1;
+    font-size: 0.95rem;
+    background: white;
+    outline: none;
+    flex: 1;
+    min-width: 180px;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.2);
+}
+
+ul {
+    margin-top: 1.2rem;
+    list-style: none;
+    background: #f8fafc;
+    border-radius: 1rem;
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-height: 220px;
+    overflow-y: auto;
+    border: 1px solid #e2e8f0;
+}
+
+li {
+    background: white;
+    padding: 0.6rem 1rem;
+    border-radius: 2rem;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+    border: 1px solid #e2e8f0;
+    font-size: 0.9rem;
+    word-break: break-word;
+    transition: 0.1s;
+}
+
+
+.magic-message {
+    background: #eef2ff;
+    padding: 0.7rem 1rem;
+    border-radius: 1.2rem;
+    font-weight: 500;
+    margin-top: 1rem;
+    display: inline-block;
+    width: auto;
+    border-left: 4px solid #3b82f6;
+}
+
+
+body.tema-oscuro {
+    background: #121826;
+    color: #e2e8f0;
+}
+
+body.tema-oscuro .card {
+    background: #1e293b;
+    border-color: #334155;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+body.tema-oscuro .desc {
+    color: #cbd5e1;
+    border-left-color: #5b6e8c;
+}
+
+body.tema-oscuro button {
+    background: #2d3a4e;
+    color: #f1f5f9;
+}
+
+body.tema-oscuro button:hover {
+    background: #3b4d66;
+}
+
+body.tema-oscuro input {
+    background: #0f172a;
+    border-color: #475569;
+    color: #f1f5f9;
+}
+
+body.tema-oscuro input:focus {
+    border-color: #60a5fa;
+}
+
+body.tema-oscuro ul {
+    background: #0f172a;
+    border-color: #334155;
+}
+
+body.tema-oscuro li {
+    background: #1e293b;
+    border-color: #334155;
+    color: #e2e8f0;
+}
+
+body.tema-oscuro .magic-message {
+    background: #1e293b;
+    border-left-color: #60a5fa;
+    color: #b9d0ff;
+}
+
+body.tema-oscuro .badge {
+    background: #334155;
+    color: #e2e8f0;
+}
+
+
+@media (max-width: 640px) {
+    body {
+        padding: 1rem;
+    }
+    .card {
+        padding: 1.2rem;
+    }
+    .demo-area {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    button, input {
+        width: 100%;
+        text-align: center;
+    }
+}

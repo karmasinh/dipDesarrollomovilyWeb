@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>semana 4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <div class="card">
+            <h2>Boton magico - Reto 1
+                <span class="badge">Eventos basicos</span>
+            </h2>
+            <div class="desc">
+                 al hacer click con el boton el parrafo vacio cambia su texto a Hola Dom, usamos <br> <code>AddEventListener</code> <br> y <br> <code>textContent</code>
+            </div>
+            <button id="btn-magico">haz clic magico</button>
+            <p id="mensaje" class="magic-message"></p>
+        </div>
+        <hr>
+
+        <div class="card">
+            <h2>Modo oscuro - Reto 2<span class="badge">Alternar clases de CSS</span></h2>
+            <div class="demo-area">
+                <button id="btn-tema">Activar/Desactivar modo oscuro</button>
+            </div>
+            
+        </div>
+        
+        <div class="card">
+            <h2>
+                Lista de tareas dinamica - Reto 3
+                <span class="badge">crear agregar elementos</span>
+            </h2>
+            <div class="desc">
+                Escribe una tarea en el campo de text, imagina que es una lista de compras o lista de tareas diarias haz click en el boton "agregar" + y se creara <br>
+                <code>&lt;li&gt;</code> dentro de la lista vacia <br>
+                se usa <code>createElement</code>, <code>appendChild</code> y propiedades del dom
+            </div>
+            <div class="demo-area">
+                <input type="text" id="tarea" placeholder="Escribe una tarea..." autocomplete="off">
+                <button id="btn-agregar">Agregar tarea</button>
+            </div>
+            <ul id="lista"></ul>
+            <p style="font-size: 0.8rem; margin-top: 0.5rem; opacity: 0.7;">
+                Puedes presionar enter dentro del input para agregar mas rapido
+            </p>
+        </div>
+        <hr>
+        
+        <div class="card">
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
